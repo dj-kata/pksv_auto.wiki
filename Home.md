@@ -13,6 +13,10 @@ https://qiita.com/almtr/items/38a7f0c3056024532e8d
 Windows側でもBluetooth機器を使いたい場合には別のマシン(Raspiなど)を用意した方がよい。  
 本リポジトリの作者はRaspberry Pi 4 B+で動作確認している。
 
+## これが確認できたらOK
+Home->コントローラ->持ち方/順番を変えるでAを押してから```python common/pairing.py```を実行してプロコンとして認識されること。
+![image](https://user-images.githubusercontent.com/61326119/216758434-434e8237-de17-4150-b7e0-cd3681dce3b7.png)
+
 
 # 注意点
 ## 付属スクリプトの実行方法について
