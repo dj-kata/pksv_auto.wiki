@@ -1,22 +1,15 @@
 # pksv_autoについて
 ポケモンSVの色々な作業を自動化するためのスクリプト類。  
-JoycontrolPluginを使う前提となっています。  
-(NXBTは色々触った結果イマイチだったのでこちらで)
+NXBTを使う前提となっています。  
+(2023/3/5にjoycontrolからNXBTへの移植を進めている)
 
-
-# 導入
-JoycontrolPluginをインストールし、Switchとペアリングできる状態にしておく  
-以下のサイトなどを参考にするとよい。  
-https://qiita.com/almtr/items/38a7f0c3056024532e8d
-
-上記記事ではWindowsから仮想マシンを経由してSwitchを操作しているが、  
-Windows側でもBluetooth機器を使いたい場合には別のマシン(Raspiなど)を用意した方がよい。  
 本リポジトリの作者はRaspberry Pi 4 B+で動作確認している。
 
-## これが確認できたらOK
-Home->コントローラ->持ち方/順番を変えるでAを押してから```python common/pairing.py```を実行してプロコンとして認識されること。
-![image](https://user-images.githubusercontent.com/61326119/216758434-434e8237-de17-4150-b7e0-cd3681dce3b7.png)
-![image](https://user-images.githubusercontent.com/61326119/216758674-7f174e13-e724-4117-ab4c-0accaf7b5d73.png)
+# 導入
+NXBTをインストールしておくこと。  
+```
+sudo apt pip3 install nxbt
+```
 
 # 注意点
 ## 付属スクリプトの実行方法について
